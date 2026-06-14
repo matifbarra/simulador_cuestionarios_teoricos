@@ -1,0 +1,18 @@
+1) ¿Qué establece la ley de Gauss?
+a. El flujo eléctrico a través de una superficie cerrada es proporcional a la carga encerrada
+b. La fuerza entre dos cargas es inversamente proporcional a la distancia
+c. El potencial es constante en un conductor
+d. La corriente es proporcional al voltaje
+
+2) ¿Cuáles de las siguientes son unidades del Sistema Internacional?
+a. Voltio
+b. Caloría
+c. Tesla
+d. Faradio
+
+3) Verdadero o falso: dentro de un conductor en equilibrio electrostático el campo eléctrico es nulo.
+
+Respuestas:
+1: a
+2: a, c, d
+3: Verdadero

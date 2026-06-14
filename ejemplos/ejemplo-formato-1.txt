@@ -1,0 +1,18 @@
+1. ¿Cuál es la unidad de capacitancia?
+A) Coulomb
+B) Faradio
+C) Ohm
+D) Tesla
+Respuesta: B
+Explicación: La capacitancia se mide en faradios (F = C/V).
+
+2. El campo eléctrico se mide en:
+A) N/C
+B) J
+C) W
+D) kg
+Respuesta: A
+
+3. Verdadero o falso: La fuerza magnética es máxima cuando v es perpendicular a B.
+Respuesta: Verdadero
+Explicación: F = q·v·B·sen(θ), máxima cuando θ = 90°.

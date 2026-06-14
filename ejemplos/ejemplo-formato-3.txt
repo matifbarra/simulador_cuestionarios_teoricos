@@ -1,0 +1,15 @@
+Pregunta 1: ¿Qué magnitud representa el campo eléctrico?
+Opciones:
+A - La fuerza eléctrica por unidad de carga
+B - La energía total del sistema
+C - La resistencia del medio
+D - La velocidad de una carga
+Correcta: A
+
+Pregunta 2: La ley de Ohm relaciona...
+Opciones:
+A - Carga, masa y aceleración
+B - Voltaje, corriente y resistencia
+C - Flujo, área y campo
+D - Fuerza, carga y distancia
+Correcta: B

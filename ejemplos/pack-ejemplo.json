@@ -1,0 +1,59 @@
+{
+  "id": "pack-ejemplo-001",
+  "nombre": "Ejemplo Electrostática U1",
+  "materia": "Física II",
+  "unidad": "Electrostática",
+  "dificultad": "mixto",
+  "fechaCreacion": "2026-06-14T00:00:00.000Z",
+  "preguntas": [
+    {
+      "id": "fis2-001",
+      "materia": "Física II",
+      "unidad": "Electrostática",
+      "dificultad": "facil",
+      "tipo": "unica",
+      "pregunta": "¿Qué magnitud representa el campo eléctrico?",
+      "opciones": [
+        "La fuerza eléctrica por unidad de carga",
+        "La energía total del sistema",
+        "La resistencia del medio",
+        "La velocidad de una carga"
+      ],
+      "respuestasCorrectas": [0],
+      "explicacion": "El campo eléctrico se define como la fuerza eléctrica por unidad de carga de prueba positiva."
+    },
+    {
+      "id": "fis2-002",
+      "materia": "Física II",
+      "unidad": "Electrostática",
+      "dificultad": "facil",
+      "tipo": "unica",
+      "pregunta": "¿Cuál es la unidad de capacitancia?",
+      "opciones": ["Coulomb", "Faradio", "Ohm", "Tesla"],
+      "respuestasCorrectas": [1],
+      "explicacion": "La capacitancia se mide en faradios (F = C/V)."
+    },
+    {
+      "id": "fis2-003",
+      "materia": "Física II",
+      "unidad": "Electrostática",
+      "dificultad": "medio",
+      "tipo": "multiple",
+      "pregunta": "¿Cuáles de las siguientes son magnitudes vectoriales?",
+      "opciones": ["Campo eléctrico", "Potencial eléctrico", "Fuerza", "Carga"],
+      "respuestasCorrectas": [0, 2],
+      "explicacion": "El campo eléctrico y la fuerza son vectores; el potencial y la carga son escalares."
+    },
+    {
+      "id": "fis2-004",
+      "materia": "Física II",
+      "unidad": "Magnetismo",
+      "dificultad": "medio",
+      "tipo": "verdadero_falso",
+      "pregunta": "La fuerza magnética es máxima cuando v es perpendicular a B.",
+      "opciones": ["Verdadero", "Falso"],
+      "respuestasCorrectas": [0],
+      "explicacion": "F = q·v·B·sen(θ), máxima cuando θ = 90° (v ⊥ B)."
+    }
+  ]
+}
